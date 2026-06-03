@@ -10,10 +10,9 @@ __pycache__/
 .idea/
 .vscode/
 
-# Data, models and results
+# Data and  models
 data/
 models/
-results/
 
 # OS specific files
 .DS_Store

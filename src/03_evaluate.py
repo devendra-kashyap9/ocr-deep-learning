@@ -49,7 +49,6 @@ results = {
     "test_accuracy": float(test_acc),
     "model_path": "models/ocr_model.h5",
     "dataset": "MNIST",
-    "timestamp": str(datetime.datetime.now()),
     "confusion_matrix_image": "results/confusion_matrix.png"
 }
 

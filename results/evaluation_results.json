@@ -1,0 +1,8 @@
+{
+    "test_loss": 0.03188077124608826,
+    "test_accuracy": 0.991100013256073,
+    "model_path": "models/ocr_model.h5",
+    "dataset": "MNIST",
+    "timestamp": "2026-06-03 15:31:37.880570",
+    "confusion_matrix_image": "results/confusion_matrix.png"
+}
